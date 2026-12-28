@@ -1,0 +1,715 @@
+{
+  "contract": "0.1",
+  "note": "Made by crossing.py. The keys are made from public text and are for testing only.",
+  "servers": [
+    {
+      "name": "The Station",
+      "address": "https://station.example",
+      "key": {
+        "kty": "EC",
+        "crv": "P-384",
+        "x": "n2OakxN018gzhzIVASqEUVWKB2uEnYjwHmvXkYj9iiteczD8Hiz-ro7o3ysQkadM",
+        "y": "LqsoWKQCmTSJK0s751BztcP3vK5qMEcOHiqMCEhryvFbId5utjJh3Sh91lrgWsqP"
+      },
+      "private": "m-hYMpTTpTcAcmEfEoisEke6e0Sb63LuncNM4MvpQ6bwXuxs6-Z26Yf8MjULXOFf",
+      "kid": "MCl_fAcSR0cqSM0g6B17iOEarq0q253UtXlDECgECOU",
+      "words": "coral episode tenant athlete caught phone"
+    },
+    {
+      "name": "Starbase",
+      "address": "https://starbase.example",
+      "key": {
+        "kty": "EC",
+        "crv": "P-384",
+        "x": "SsBY5KfO4KYI7T1vK1FM7CdeIsOWM7HD9ulMWfPcLPLj1nqEYtd4tyHug3ueqLEy",
+        "y": "yH0VaNGgkKg9cYaYTJ6WIfdeUd9FjQkBMOC1qEBnQbQU1yrzEr7lwfNlGqiGTBMW"
+      },
+      "private": "M1hw_SAn_P-PmbTLMUXz3cYbGyEILC51mZWQSSz941BHZizd5MZ42moyaLqMeD--",
+      "kid": "Zx5u2tBX27rEu_CXJI1qEDv2wU4HCH98FyrV9lVaTzU",
+      "words": "grow vibrant repeat pass laundry talent"
+    }
+  ],
+  "messages": {
+    "card": {
+      "signed_by": "https://station.example",
+      "header": {
+        "alg": "ES384",
+        "typ": "docking+jwt",
+        "kid": "MCl_fAcSR0cqSM0g6B17iOEarq0q253UtXlDECgECOU"
+      },
+      "payload": {
+        "v": "0.1",
+        "kind": "card",
+        "iss": "https://station.example",
+        "jti": "c2933bb1-d43a-472c-961f-8b202c468a97",
+        "iat": 1798315200,
+        "exp": 1798315260,
+        "body": {
+          "name": "The Station",
+          "address": "https://station.example",
+          "key": {
+            "kty": "EC",
+            "crv": "P-384",
+            "x": "n2OakxN018gzhzIVASqEUVWKB2uEnYjwHmvXkYj9iiteczD8Hiz-ro7o3ysQkadM",
+            "y": "LqsoWKQCmTSJK0s751BztcP3vK5qMEcOHiqMCEhryvFbId5utjJh3Sh91lrgWsqP"
+          },
+          "versions": [
+            "0.1"
+          ],
+          "messages": "https://station.example/docking/messages",
+          "landing": "https://station.example/docking/arrive",
+          "link": "https://station.example/docking/link",
+          "linked": "https://station.example/docking/linked",
+          "accepts": [
+            {
+              "kind": "avatar",
+              "formats": [
+                "vrm-1.0",
+                "vrm-0.x"
+              ],
+              "max_bytes": 52428800
+            }
+          ]
+        }
+      },
+      "token": "eyJhbGciOiJFUzM4NCIsInR5cCI6ImRvY2tpbmcrand0Iiwia2lkIjoiTUNsX2ZBY1NSMGNxU00wZzZCMTdpT0VhcnEwcTI1M1V0WGxERUNnRUNPVSJ9.eyJ2IjoiMC4xIiwia2luZCI6ImNhcmQiLCJpc3MiOiJodHRwczovL3N0YXRpb24uZXhhbXBsZSIsImp0aSI6ImMyOTMzYmIxLWQ0M2EtNDcyYy05NjFmLThiMjAyYzQ2OGE5NyIsImlhdCI6MTc5ODMxNTIwMCwiZXhwIjoxNzk4MzE1MjYwLCJib2R5Ijp7Im5hbWUiOiJUaGUgU3RhdGlvbiIsImFkZHJlc3MiOiJodHRwczovL3N0YXRpb24uZXhhbXBsZSIsImtleSI6eyJrdHkiOiJFQyIsImNydiI6IlAtMzg0IiwieCI6Im4yT2FreE4wMThnemh6SVZBU3FFVVZXS0IydUVuWWp3SG12WGtZajlpaXRlY3pEOEhpei1ybzdvM3lzUWthZE0iLCJ5IjoiTHFzb1dLUUNtVFNKSzBzNzUxQnp0Y1Azdks1cU1FY09IaXFNQ0Vocnl2RmJJZDV1dGpKaDNTaDkxbHJnV3NxUCJ9LCJ2ZXJzaW9ucyI6WyIwLjEiXSwibWVzc2FnZXMiOiJodHRwczovL3N0YXRpb24uZXhhbXBsZS9kb2NraW5nL21lc3NhZ2VzIiwibGFuZGluZyI6Imh0dHBzOi8vc3RhdGlvbi5leGFtcGxlL2RvY2tpbmcvYXJyaXZlIiwibGluayI6Imh0dHBzOi8vc3RhdGlvbi5leGFtcGxlL2RvY2tpbmcvbGluayIsImxpbmtlZCI6Imh0dHBzOi8vc3RhdGlvbi5leGFtcGxlL2RvY2tpbmcvbGlua2VkIiwiYWNjZXB0cyI6W3sia2luZCI6ImF2YXRhciIsImZvcm1hdHMiOlsidnJtLTEuMCIsInZybS0wLngiXSwibWF4X2J5dGVzIjo1MjQyODgwMH1dfX0.P0RySqgHi8Z2xLQKKn0OICBzTzANNfgOM01JU9dRM1ziNIfBgWX0WSuEoCrK0opY4wK7VPBCFcNRvV6MuALsmXRiwEZc7TkV2UTL0O7qKOGqkr7PvcM3fevwfg-McHXY"
+    },
+    "state": {
+      "signed_by": "https://station.example",
+      "header": {
+        "alg": "ES384",
+        "typ": "docking+jwt",
+        "kid": "MCl_fAcSR0cqSM0g6B17iOEarq0q253UtXlDECgECOU"
+      },
+      "payload": {
+        "v": "0.1",
+        "kind": "state",
+        "iss": "https://station.example",
+        "aud": "https://starbase.example",
+        "jti": "9a0fe0e8-7460-45b1-9be0-fe942249c858",
+        "iat": 1798315200,
+        "exp": 1798315260,
+        "body": {
+          "dock": "dock-1"
+        }
+      },
+      "token": "eyJhbGciOiJFUzM4NCIsInR5cCI6ImRvY2tpbmcrand0Iiwia2lkIjoiTUNsX2ZBY1NSMGNxU00wZzZCMTdpT0VhcnEwcTI1M1V0WGxERUNnRUNPVSJ9.eyJ2IjoiMC4xIiwia2luZCI6InN0YXRlIiwiaXNzIjoiaHR0cHM6Ly9zdGF0aW9uLmV4YW1wbGUiLCJhdWQiOiJodHRwczovL3N0YXJiYXNlLmV4YW1wbGUiLCJqdGkiOiI5YTBmZTBlOC03NDYwLTQ1YjEtOWJlMC1mZTk0MjI0OWM4NTgiLCJpYXQiOjE3OTgzMTUyMDAsImV4cCI6MTc5ODMxNTI2MCwiYm9keSI6eyJkb2NrIjoiZG9jay0xIn19.JQ9DfPJ45yhXxEGP1szKJBbWZhgMNryH3Ld1JNGDPgCJFx7AFxxvgiwvQakV_VIlSdZploxxR8e0jTmEh85dCR-f8VXIESyO9ByXG4lPQ6s3eiOp0Ti2T6DBME1U3RmQ"
+    },
+    "state-answer": {
+      "signed_by": "https://starbase.example",
+      "header": {
+        "alg": "ES384",
+        "typ": "docking+jwt",
+        "kid": "Zx5u2tBX27rEu_CXJI1qEDv2wU4HCH98FyrV9lVaTzU"
+      },
+      "payload": {
+        "v": "0.1",
+        "kind": "answer",
+        "iss": "https://starbase.example",
+        "aud": "https://station.example",
+        "jti": "3fa287e1-c592-448b-a1b1-d557825b6efb",
+        "re": "9a0fe0e8-7460-45b1-9be0-fe942249c858",
+        "iat": 1798315200,
+        "exp": 1798315260,
+        "body": {
+          "door": "open"
+        }
+      },
+      "token": "eyJhbGciOiJFUzM4NCIsInR5cCI6ImRvY2tpbmcrand0Iiwia2lkIjoiWng1dTJ0QlgyN3JFdV9DWEpJMXFFRHYyd1U0SENIOThGeXJWOWxWYVR6VSJ9.eyJ2IjoiMC4xIiwia2luZCI6ImFuc3dlciIsImlzcyI6Imh0dHBzOi8vc3RhcmJhc2UuZXhhbXBsZSIsImF1ZCI6Imh0dHBzOi8vc3RhdGlvbi5leGFtcGxlIiwianRpIjoiM2ZhMjg3ZTEtYzU5Mi00NDhiLWExYjEtZDU1NzgyNWI2ZWZiIiwicmUiOiI5YTBmZTBlOC03NDYwLTQ1YjEtOWJlMC1mZTk0MjI0OWM4NTgiLCJpYXQiOjE3OTgzMTUyMDAsImV4cCI6MTc5ODMxNTI2MCwiYm9keSI6eyJkb29yIjoib3BlbiJ9fQ.PCZEzysgNcEU26TBwf0G1xX-DLP_5lMPk1PAekzsjD_D8f6Z-5PkTSmZtkdPFLTGHPiG8T7XxILEO6_EX7Vhk1vSsOL6_VcSvARXb3xa4SJTMTgaL5mbqa5twsLN_Lwa"
+    },
+    "ask": {
+      "signed_by": "https://station.example",
+      "header": {
+        "alg": "ES384",
+        "typ": "docking+jwt",
+        "kid": "MCl_fAcSR0cqSM0g6B17iOEarq0q253UtXlDECgECOU"
+      },
+      "payload": {
+        "v": "0.1",
+        "kind": "ask",
+        "iss": "https://station.example",
+        "aud": "https://starbase.example",
+        "jti": "d52d96fa-a09c-44c5-af30-9e9643653beb",
+        "iat": 1798315200,
+        "exp": 1798315260,
+        "body": {
+          "trip": "4375a26a-be11-4980-b80f-56a4174ae8cf",
+          "dock": "dock-1",
+          "travellers": [
+            {
+              "leaving_number": "p-1041",
+              "name": "Alice",
+              "wear": "brought",
+              "things": [
+                {
+                  "kind": "avatar",
+                  "item": "63ea9e6c-27e0-47ee-98a5-ebf333ca907c",
+                  "name": "Fox engineer",
+                  "hash": "sha256:13befaefccdb193065b21251cb0d89243679c37dff82c1675b21f0f80517be99",
+                  "size": 24,
+                  "format": "vrm-1.0",
+                  "turn": 0,
+                  "made_by": [
+                    "Alice"
+                  ],
+                  "credit": null,
+                  "terms": {
+                    "wear": {
+                      "ok": true,
+                      "says": "file"
+                    },
+                    "change": {
+                      "ok": true,
+                      "says": "file"
+                    },
+                    "pass_on": {
+                      "ok": true,
+                      "says": "maker"
+                    },
+                    "pass_on_changed": {
+                      "ok": true,
+                      "says": "file"
+                    }
+                  },
+                  "from": null
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "token": "eyJhbGciOiJFUzM4NCIsInR5cCI6ImRvY2tpbmcrand0Iiwia2lkIjoiTUNsX2ZBY1NSMGNxU00wZzZCMTdpT0VhcnEwcTI1M1V0WGxERUNnRUNPVSJ9.eyJ2IjoiMC4xIiwia2luZCI6ImFzayIsImlzcyI6Imh0dHBzOi8vc3RhdGlvbi5leGFtcGxlIiwiYXVkIjoiaHR0cHM6Ly9zdGFyYmFzZS5leGFtcGxlIiwianRpIjoiZDUyZDk2ZmEtYTA5Yy00NGM1LWFmMzAtOWU5NjQzNjUzYmViIiwiaWF0IjoxNzk4MzE1MjAwLCJleHAiOjE3OTgzMTUyNjAsImJvZHkiOnsidHJpcCI6IjQzNzVhMjZhLWJlMTEtNDk4MC1iODBmLTU2YTQxNzRhZThjZiIsImRvY2siOiJkb2NrLTEiLCJ0cmF2ZWxsZXJzIjpbeyJsZWF2aW5nX251bWJlciI6InAtMTA0MSIsIm5hbWUiOiJBbGljZSIsIndlYXIiOiJicm91Z2h0IiwidGhpbmdzIjpbeyJraW5kIjoiYXZhdGFyIiwiaXRlbSI6IjYzZWE5ZTZjLTI3ZTAtNDdlZS05OGE1LWViZjMzM2NhOTA3YyIsIm5hbWUiOiJGb3ggZW5naW5lZXIiLCJoYXNoIjoic2hhMjU2OjEzYmVmYWVmY2NkYjE5MzA2NWIyMTI1MWNiMGQ4OTI0MzY3OWMzN2RmZjgyYzE2NzViMjFmMGY4MDUxN2JlOTkiLCJzaXplIjoyNCwiZm9ybWF0IjoidnJtLTEuMCIsInR1cm4iOjAsIm1hZGVfYnkiOlsiQWxpY2UiXSwiY3JlZGl0IjpudWxsLCJ0ZXJtcyI6eyJ3ZWFyIjp7Im9rIjp0cnVlLCJzYXlzIjoiZmlsZSJ9LCJjaGFuZ2UiOnsib2siOnRydWUsInNheXMiOiJmaWxlIn0sInBhc3Nfb24iOnsib2siOnRydWUsInNheXMiOiJtYWtlciJ9LCJwYXNzX29uX2NoYW5nZWQiOnsib2siOnRydWUsInNheXMiOiJmaWxlIn19LCJmcm9tIjpudWxsfV19XX19.5yUWiL2R6vm57lQv363OPPd9R205IucV4Sgbp-vb7_-_rB5LntEDSDjJZGi_GsUA_0DVBP4d4ElGJO9_uct3_0btQqOXRpKM1YQ-tnWDIiSFbsGRrOuGuuwREEFMM0c8"
+    },
+    "ask-answer": {
+      "signed_by": "https://starbase.example",
+      "header": {
+        "alg": "ES384",
+        "typ": "docking+jwt",
+        "kid": "Zx5u2tBX27rEu_CXJI1qEDv2wU4HCH98FyrV9lVaTzU"
+      },
+      "payload": {
+        "v": "0.1",
+        "kind": "answer",
+        "iss": "https://starbase.example",
+        "aud": "https://station.example",
+        "jti": "0b63f562-1120-406e-8d1b-25fd695e8aea",
+        "re": "d52d96fa-a09c-44c5-af30-9e9643653beb",
+        "iat": 1798315200,
+        "exp": 1798315260,
+        "body": {
+          "trip": "4375a26a-be11-4980-b80f-56a4174ae8cf",
+          "result": "yes",
+          "travellers": [
+            {
+              "leaving_number": "p-1041",
+              "code": "0YI3dH7QV5qSYWVDUeUEjyWUbUmgKhx4",
+              "code_ends": 1798315320,
+              "wait": 600,
+              "linked": false,
+              "newcomers": "invite",
+              "keeps_look": false,
+              "things": [
+                {
+                  "item": "63ea9e6c-27e0-47ee-98a5-ebf333ca907c",
+                  "answer": "send"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "token": "eyJhbGciOiJFUzM4NCIsInR5cCI6ImRvY2tpbmcrand0Iiwia2lkIjoiWng1dTJ0QlgyN3JFdV9DWEpJMXFFRHYyd1U0SENIOThGeXJWOWxWYVR6VSJ9.eyJ2IjoiMC4xIiwia2luZCI6ImFuc3dlciIsImlzcyI6Imh0dHBzOi8vc3RhcmJhc2UuZXhhbXBsZSIsImF1ZCI6Imh0dHBzOi8vc3RhdGlvbi5leGFtcGxlIiwianRpIjoiMGI2M2Y1NjItMTEyMC00MDZlLThkMWItMjVmZDY5NWU4YWVhIiwicmUiOiJkNTJkOTZmYS1hMDljLTQ0YzUtYWYzMC05ZTk2NDM2NTNiZWIiLCJpYXQiOjE3OTgzMTUyMDAsImV4cCI6MTc5ODMxNTI2MCwiYm9keSI6eyJ0cmlwIjoiNDM3NWEyNmEtYmUxMS00OTgwLWI4MGYtNTZhNDE3NGFlOGNmIiwicmVzdWx0IjoieWVzIiwidHJhdmVsbGVycyI6W3sibGVhdmluZ19udW1iZXIiOiJwLTEwNDEiLCJjb2RlIjoiMFlJM2RIN1FWNXFTWVdWRFVlVUVqeVdVYlVtZ0toeDQiLCJjb2RlX2VuZHMiOjE3OTgzMTUzMjAsIndhaXQiOjYwMCwibGlua2VkIjpmYWxzZSwibmV3Y29tZXJzIjoiaW52aXRlIiwia2VlcHNfbG9vayI6ZmFsc2UsInRoaW5ncyI6W3siaXRlbSI6IjYzZWE5ZTZjLTI3ZTAtNDdlZS05OGE1LWViZjMzM2NhOTA3YyIsImFuc3dlciI6InNlbmQifV19XX19.qyWBcYjiKC-EeM0nP_D15uuAfBwaHdWUy9fLHm28irgSWQ5jZ_bOIi042tft0W4_LWXtxxnJFGIT5nSHSicye0FlN6gVo10H-hxlf1QtsVhlltGWLGhA5rz8mUk9E-nh"
+    },
+    "landed": {
+      "signed_by": "https://starbase.example",
+      "header": {
+        "alg": "ES384",
+        "typ": "docking+jwt",
+        "kid": "Zx5u2tBX27rEu_CXJI1qEDv2wU4HCH98FyrV9lVaTzU"
+      },
+      "payload": {
+        "v": "0.1",
+        "kind": "landed",
+        "iss": "https://starbase.example",
+        "aud": "https://station.example",
+        "jti": "ff79842e-14e0-437f-9915-166b65f50bfe",
+        "iat": 1798315200,
+        "exp": 1798315260,
+        "body": {
+          "trip": "4375a26a-be11-4980-b80f-56a4174ae8cf",
+          "leaving_number": "p-1041"
+        }
+      },
+      "token": "eyJhbGciOiJFUzM4NCIsInR5cCI6ImRvY2tpbmcrand0Iiwia2lkIjoiWng1dTJ0QlgyN3JFdV9DWEpJMXFFRHYyd1U0SENIOThGeXJWOWxWYVR6VSJ9.eyJ2IjoiMC4xIiwia2luZCI6ImxhbmRlZCIsImlzcyI6Imh0dHBzOi8vc3RhcmJhc2UuZXhhbXBsZSIsImF1ZCI6Imh0dHBzOi8vc3RhdGlvbi5leGFtcGxlIiwianRpIjoiZmY3OTg0MmUtMTRlMC00MzdmLTk5MTUtMTY2YjY1ZjUwYmZlIiwiaWF0IjoxNzk4MzE1MjAwLCJleHAiOjE3OTgzMTUyNjAsImJvZHkiOnsidHJpcCI6IjQzNzVhMjZhLWJlMTEtNDk4MC1iODBmLTU2YTQxNzRhZThjZiIsImxlYXZpbmdfbnVtYmVyIjoicC0xMDQxIn19.u1g9sJ1h-Q33a0bt68nDDh-jj9Ck4k31hZLL6xOgjVK4yFm-SDJsERt9pAOPSuGS2gxKxTOdKucFo_s3egn60Jj-_wRKkPn4a8GZhLAkgJzu0F4EcrmHsfJ8iYJA0Vxh"
+    },
+    "landed-answer": {
+      "signed_by": "https://station.example",
+      "header": {
+        "alg": "ES384",
+        "typ": "docking+jwt",
+        "kid": "MCl_fAcSR0cqSM0g6B17iOEarq0q253UtXlDECgECOU"
+      },
+      "payload": {
+        "v": "0.1",
+        "kind": "answer",
+        "iss": "https://station.example",
+        "aud": "https://starbase.example",
+        "jti": "eef060af-817f-49b4-a022-305cd1ff3e62",
+        "re": "ff79842e-14e0-437f-9915-166b65f50bfe",
+        "iat": 1798315200,
+        "exp": 1798315260,
+        "body": {
+          "go": "on"
+        }
+      },
+      "token": "eyJhbGciOiJFUzM4NCIsInR5cCI6ImRvY2tpbmcrand0Iiwia2lkIjoiTUNsX2ZBY1NSMGNxU00wZzZCMTdpT0VhcnEwcTI1M1V0WGxERUNnRUNPVSJ9.eyJ2IjoiMC4xIiwia2luZCI6ImFuc3dlciIsImlzcyI6Imh0dHBzOi8vc3RhdGlvbi5leGFtcGxlIiwiYXVkIjoiaHR0cHM6Ly9zdGFyYmFzZS5leGFtcGxlIiwianRpIjoiZWVmMDYwYWYtODE3Zi00OWI0LWEwMjItMzA1Y2QxZmYzZTYyIiwicmUiOiJmZjc5ODQyZS0xNGUwLTQzN2YtOTkxNS0xNjZiNjVmNTBiZmUiLCJpYXQiOjE3OTgzMTUyMDAsImV4cCI6MTc5ODMxNTI2MCwiYm9keSI6eyJnbyI6Im9uIn19.bvsH1TNxNQgrgyPk9bK8nXmmioi-QSt27rqXvlx_UswZmmXlUD7rGV_KQoRrOFGv3JplYNFdYAXTZZ06ljfgedqw-jAUPXyVkuz1x_F2Tszjseti0BarS5GrjeaMOBGo"
+    },
+    "link": {
+      "signed_by": "https://starbase.example",
+      "header": {
+        "alg": "ES384",
+        "typ": "docking+jwt",
+        "kid": "Zx5u2tBX27rEu_CXJI1qEDv2wU4HCH98FyrV9lVaTzU"
+      },
+      "payload": {
+        "v": "0.1",
+        "kind": "link",
+        "iss": "https://starbase.example",
+        "aud": "https://station.example",
+        "jti": "96acb611-fcd6-4e83-876a-c901c05df855",
+        "iat": 1798315200,
+        "exp": 1798315260,
+        "body": {
+          "trip": "4375a26a-be11-4980-b80f-56a4174ae8cf",
+          "leaving_number": "p-1041"
+        }
+      },
+      "token": "eyJhbGciOiJFUzM4NCIsInR5cCI6ImRvY2tpbmcrand0Iiwia2lkIjoiWng1dTJ0QlgyN3JFdV9DWEpJMXFFRHYyd1U0SENIOThGeXJWOWxWYVR6VSJ9.eyJ2IjoiMC4xIiwia2luZCI6ImxpbmsiLCJpc3MiOiJodHRwczovL3N0YXJiYXNlLmV4YW1wbGUiLCJhdWQiOiJodHRwczovL3N0YXRpb24uZXhhbXBsZSIsImp0aSI6Ijk2YWNiNjExLWZjZDYtNGU4My04NzZhLWM5MDFjMDVkZjg1NSIsImlhdCI6MTc5ODMxNTIwMCwiZXhwIjoxNzk4MzE1MjYwLCJib2R5Ijp7InRyaXAiOiI0Mzc1YTI2YS1iZTExLTQ5ODAtYjgwZi01NmE0MTc0YWU4Y2YiLCJsZWF2aW5nX251bWJlciI6InAtMTA0MSJ9fQ.MM_UVXIxuC9rSVMQ_a5KLh3d3y5MIGTEqcByoGesHPZPRSUSzeI7_f0P1QMRBYSCyx4idwldxt1H_LMyqpvqVtU4CDABCjh-SlfzrmyXXaNbkZj-R1TqM0pUKyWeQMca"
+    },
+    "link-answer": {
+      "signed_by": "https://station.example",
+      "header": {
+        "alg": "ES384",
+        "typ": "docking+jwt",
+        "kid": "MCl_fAcSR0cqSM0g6B17iOEarq0q253UtXlDECgECOU"
+      },
+      "payload": {
+        "v": "0.1",
+        "kind": "link-answer",
+        "iss": "https://station.example",
+        "aud": "https://starbase.example",
+        "jti": "47441e5f-90f3-48fa-ac20-330d200f2034",
+        "re": "96acb611-fcd6-4e83-876a-c901c05df855",
+        "iat": 1798315200,
+        "exp": 1798315260,
+        "body": {
+          "trip": "4375a26a-be11-4980-b80f-56a4174ae8cf",
+          "result": "yes"
+        }
+      },
+      "token": "eyJhbGciOiJFUzM4NCIsInR5cCI6ImRvY2tpbmcrand0Iiwia2lkIjoiTUNsX2ZBY1NSMGNxU00wZzZCMTdpT0VhcnEwcTI1M1V0WGxERUNnRUNPVSJ9.eyJ2IjoiMC4xIiwia2luZCI6ImxpbmstYW5zd2VyIiwiaXNzIjoiaHR0cHM6Ly9zdGF0aW9uLmV4YW1wbGUiLCJhdWQiOiJodHRwczovL3N0YXJiYXNlLmV4YW1wbGUiLCJqdGkiOiI0NzQ0MWU1Zi05MGYzLTQ4ZmEtYWMyMC0zMzBkMjAwZjIwMzQiLCJyZSI6Ijk2YWNiNjExLWZjZDYtNGU4My04NzZhLWM5MDFjMDVkZjg1NSIsImlhdCI6MTc5ODMxNTIwMCwiZXhwIjoxNzk4MzE1MjYwLCJib2R5Ijp7InRyaXAiOiI0Mzc1YTI2YS1iZTExLTQ5ODAtYjgwZi01NmE0MTc0YWU4Y2YiLCJyZXN1bHQiOiJ5ZXMifX0.s6oTfuFbwh8dCSEvQoIIR3iLSDJnn9dXZ1Rtxs-WL3WPEHbUBsaXXEjWZeS57d7Pz1ztEbAr3U-5TclUT3RtDOfkjLV2alnBHY9GeUVZXcOx890jX6QnPW1gT9GtANHf"
+    },
+    "linked": {
+      "signed_by": "https://starbase.example",
+      "header": {
+        "alg": "ES384",
+        "typ": "docking+jwt",
+        "kid": "Zx5u2tBX27rEu_CXJI1qEDv2wU4HCH98FyrV9lVaTzU"
+      },
+      "payload": {
+        "v": "0.1",
+        "kind": "linked",
+        "iss": "https://starbase.example",
+        "aud": "https://station.example",
+        "jti": "72dbb424-b1dc-4e1d-b956-066933f09590",
+        "iat": 1798315200,
+        "exp": 1798315260,
+        "body": {
+          "trip": "4375a26a-be11-4980-b80f-56a4174ae8cf",
+          "leaving_number": "p-1041",
+          "entering_number": "u7"
+        }
+      },
+      "token": "eyJhbGciOiJFUzM4NCIsInR5cCI6ImRvY2tpbmcrand0Iiwia2lkIjoiWng1dTJ0QlgyN3JFdV9DWEpJMXFFRHYyd1U0SENIOThGeXJWOWxWYVR6VSJ9.eyJ2IjoiMC4xIiwia2luZCI6ImxpbmtlZCIsImlzcyI6Imh0dHBzOi8vc3RhcmJhc2UuZXhhbXBsZSIsImF1ZCI6Imh0dHBzOi8vc3RhdGlvbi5leGFtcGxlIiwianRpIjoiNzJkYmI0MjQtYjFkYy00ZTFkLWI5NTYtMDY2OTMzZjA5NTkwIiwiaWF0IjoxNzk4MzE1MjAwLCJleHAiOjE3OTgzMTUyNjAsImJvZHkiOnsidHJpcCI6IjQzNzVhMjZhLWJlMTEtNDk4MC1iODBmLTU2YTQxNzRhZThjZiIsImxlYXZpbmdfbnVtYmVyIjoicC0xMDQxIiwiZW50ZXJpbmdfbnVtYmVyIjoidTcifX0.tHlRXqvYW1s2fRjY66RI6KllPt6qZczoarVGozuGVespkDviRZ385vTbTexZ7B5L6L-06V-acgvgleBQDVpsmMBcyD45mW9SMCBYjACkXG_6YHekVvIatapsjOpF_yFM"
+    },
+    "linked-answer": {
+      "signed_by": "https://station.example",
+      "header": {
+        "alg": "ES384",
+        "typ": "docking+jwt",
+        "kid": "MCl_fAcSR0cqSM0g6B17iOEarq0q253UtXlDECgECOU"
+      },
+      "payload": {
+        "v": "0.1",
+        "kind": "answer",
+        "iss": "https://station.example",
+        "aud": "https://starbase.example",
+        "jti": "ff7e9f3c-8249-4186-aa5d-8890116940c6",
+        "re": "72dbb424-b1dc-4e1d-b956-066933f09590",
+        "iat": 1798315200,
+        "exp": 1798315260,
+        "body": {
+          "trip": "4375a26a-be11-4980-b80f-56a4174ae8cf",
+          "stored": true
+        }
+      },
+      "token": "eyJhbGciOiJFUzM4NCIsInR5cCI6ImRvY2tpbmcrand0Iiwia2lkIjoiTUNsX2ZBY1NSMGNxU00wZzZCMTdpT0VhcnEwcTI1M1V0WGxERUNnRUNPVSJ9.eyJ2IjoiMC4xIiwia2luZCI6ImFuc3dlciIsImlzcyI6Imh0dHBzOi8vc3RhdGlvbi5leGFtcGxlIiwiYXVkIjoiaHR0cHM6Ly9zdGFyYmFzZS5leGFtcGxlIiwianRpIjoiZmY3ZTlmM2MtODI0OS00MTg2LWFhNWQtODg5MDExNjk0MGM2IiwicmUiOiI3MmRiYjQyNC1iMWRjLTRlMWQtYjk1Ni0wNjY5MzNmMDk1OTAiLCJpYXQiOjE3OTgzMTUyMDAsImV4cCI6MTc5ODMxNTI2MCwiYm9keSI6eyJ0cmlwIjoiNDM3NWEyNmEtYmUxMS00OTgwLWI4MGYtNTZhNDE3NGFlOGNmIiwic3RvcmVkIjp0cnVlfX0.J_E3gFPmpAFk3n4h7yC-TbjyI4TaVfvrivPlgzY1y68za7daMa4m8dtPz-1Cjc6IbAqnS-jfrr-QxfPTs5quRF-XVNBK-l2GAgrYE4jit2WJhH8zsCYYJQ6Pcnw9GTFC"
+    },
+    "fetch": {
+      "signed_by": "https://starbase.example",
+      "header": {
+        "alg": "ES384",
+        "typ": "docking+jwt",
+        "kid": "Zx5u2tBX27rEu_CXJI1qEDv2wU4HCH98FyrV9lVaTzU"
+      },
+      "payload": {
+        "v": "0.1",
+        "kind": "fetch",
+        "iss": "https://starbase.example",
+        "aud": "https://station.example",
+        "jti": "4d371021-a2ec-4184-93a7-fefbee18819d",
+        "iat": 1798315200,
+        "exp": 1798315260,
+        "body": {
+          "trip": "4375a26a-be11-4980-b80f-56a4174ae8cf",
+          "leaving_number": "p-1041",
+          "hash": "sha256:13befaefccdb193065b21251cb0d89243679c37dff82c1675b21f0f80517be99"
+        }
+      },
+      "token": "eyJhbGciOiJFUzM4NCIsInR5cCI6ImRvY2tpbmcrand0Iiwia2lkIjoiWng1dTJ0QlgyN3JFdV9DWEpJMXFFRHYyd1U0SENIOThGeXJWOWxWYVR6VSJ9.eyJ2IjoiMC4xIiwia2luZCI6ImZldGNoIiwiaXNzIjoiaHR0cHM6Ly9zdGFyYmFzZS5leGFtcGxlIiwiYXVkIjoiaHR0cHM6Ly9zdGF0aW9uLmV4YW1wbGUiLCJqdGkiOiI0ZDM3MTAyMS1hMmVjLTQxODQtOTNhNy1mZWZiZWUxODgxOWQiLCJpYXQiOjE3OTgzMTUyMDAsImV4cCI6MTc5ODMxNTI2MCwiYm9keSI6eyJ0cmlwIjoiNDM3NWEyNmEtYmUxMS00OTgwLWI4MGYtNTZhNDE3NGFlOGNmIiwibGVhdmluZ19udW1iZXIiOiJwLTEwNDEiLCJoYXNoIjoic2hhMjU2OjEzYmVmYWVmY2NkYjE5MzA2NWIyMTI1MWNiMGQ4OTI0MzY3OWMzN2RmZjgyYzE2NzViMjFmMGY4MDUxN2JlOTkifX0.aDC9twb_a4nvxWH5ZqyirvxrBEMBzhT52_5VGs1RP1W83eqs6Vjf8w_YMaAwA220CCo1b3pinm_p529etx1ZmgudwPtM8aliYfnYlCcEDrMucDqpM5XI8wyCGN9Kgmbo"
+    },
+    "arrived": {
+      "signed_by": "https://starbase.example",
+      "header": {
+        "alg": "ES384",
+        "typ": "docking+jwt",
+        "kid": "Zx5u2tBX27rEu_CXJI1qEDv2wU4HCH98FyrV9lVaTzU"
+      },
+      "payload": {
+        "v": "0.1",
+        "kind": "arrived",
+        "iss": "https://starbase.example",
+        "aud": "https://station.example",
+        "jti": "77a388cd-8e2e-4d3c-a950-d0fdb7bcb006",
+        "iat": 1798315200,
+        "exp": 1798315260,
+        "body": {
+          "trip": "4375a26a-be11-4980-b80f-56a4174ae8cf",
+          "leaving_number": "p-1041",
+          "keeps_look": false
+        }
+      },
+      "token": "eyJhbGciOiJFUzM4NCIsInR5cCI6ImRvY2tpbmcrand0Iiwia2lkIjoiWng1dTJ0QlgyN3JFdV9DWEpJMXFFRHYyd1U0SENIOThGeXJWOWxWYVR6VSJ9.eyJ2IjoiMC4xIiwia2luZCI6ImFycml2ZWQiLCJpc3MiOiJodHRwczovL3N0YXJiYXNlLmV4YW1wbGUiLCJhdWQiOiJodHRwczovL3N0YXRpb24uZXhhbXBsZSIsImp0aSI6Ijc3YTM4OGNkLThlMmUtNGQzYy1hOTUwLWQwZmRiN2JjYjAwNiIsImlhdCI6MTc5ODMxNTIwMCwiZXhwIjoxNzk4MzE1MjYwLCJib2R5Ijp7InRyaXAiOiI0Mzc1YTI2YS1iZTExLTQ5ODAtYjgwZi01NmE0MTc0YWU4Y2YiLCJsZWF2aW5nX251bWJlciI6InAtMTA0MSIsImtlZXBzX2xvb2siOmZhbHNlfX0.FezRQKt0xVMNI5RmbjDKJu9xGVoLvo3ldqG0eWaht8Couk305O4F0te5Ot7QVI6U6wFM1GFdqFTrekfx0SUX8L7PaMAvLusWH4Np10j1lLo8Tdj7GZ7kkEF0gziJ_XWP"
+    },
+    "arrived-answer": {
+      "signed_by": "https://station.example",
+      "header": {
+        "alg": "ES384",
+        "typ": "docking+jwt",
+        "kid": "MCl_fAcSR0cqSM0g6B17iOEarq0q253UtXlDECgECOU"
+      },
+      "payload": {
+        "v": "0.1",
+        "kind": "answer",
+        "iss": "https://station.example",
+        "aud": "https://starbase.example",
+        "jti": "ab29824f-d921-410d-bef5-f7fbb27bccbf",
+        "re": "77a388cd-8e2e-4d3c-a950-d0fdb7bcb006",
+        "iat": 1798315200,
+        "exp": 1798315260,
+        "body": {
+          "trip": "4375a26a-be11-4980-b80f-56a4174ae8cf",
+          "removed": true
+        }
+      },
+      "token": "eyJhbGciOiJFUzM4NCIsInR5cCI6ImRvY2tpbmcrand0Iiwia2lkIjoiTUNsX2ZBY1NSMGNxU00wZzZCMTdpT0VhcnEwcTI1M1V0WGxERUNnRUNPVSJ9.eyJ2IjoiMC4xIiwia2luZCI6ImFuc3dlciIsImlzcyI6Imh0dHBzOi8vc3RhdGlvbi5leGFtcGxlIiwiYXVkIjoiaHR0cHM6Ly9zdGFyYmFzZS5leGFtcGxlIiwianRpIjoiYWIyOTgyNGYtZDkyMS00MTBkLWJlZjUtZjdmYmIyN2JjY2JmIiwicmUiOiI3N2EzODhjZC04ZTJlLTRkM2MtYTk1MC1kMGZkYjdiY2IwMDYiLCJpYXQiOjE3OTgzMTUyMDAsImV4cCI6MTc5ODMxNTI2MCwiYm9keSI6eyJ0cmlwIjoiNDM3NWEyNmEtYmUxMS00OTgwLWI4MGYtNTZhNDE3NGFlOGNmIiwicmVtb3ZlZCI6dHJ1ZX19.u8G9c1R1SCmPbclCDNsj6IzfAsteFz_hfDWhq8Vc7QeD_h-XXT9oMAfUduPMg7prOwpmrUDyPGd9VlJtJc69qeFR2NGnpYFD93IFQMDAIYsG-4RO0XJI2TptZkiLuv6F"
+    },
+    "ask-home": {
+      "signed_by": "https://starbase.example",
+      "header": {
+        "alg": "ES384",
+        "typ": "docking+jwt",
+        "kid": "Zx5u2tBX27rEu_CXJI1qEDv2wU4HCH98FyrV9lVaTzU"
+      },
+      "payload": {
+        "v": "0.1",
+        "kind": "ask",
+        "iss": "https://starbase.example",
+        "aud": "https://station.example",
+        "jti": "2f4c3bc4-2348-4542-84ea-3d06be3a5abe",
+        "iat": 1798317000,
+        "exp": 1798317060,
+        "body": {
+          "trip": "09b3d747-618e-4d0f-b47f-ad281b6f5ac2",
+          "dock": "dock-1",
+          "travellers": [
+            {
+              "leaving_number": "u7",
+              "name": "alice_b",
+              "wear": "brought",
+              "things": [
+                {
+                  "kind": "avatar",
+                  "item": "63ea9e6c-27e0-47ee-98a5-ebf333ca907c",
+                  "name": "Fox engineer",
+                  "hash": "sha256:13befaefccdb193065b21251cb0d89243679c37dff82c1675b21f0f80517be99",
+                  "size": 24,
+                  "format": "vrm-1.0",
+                  "turn": 0,
+                  "made_by": [
+                    "Alice"
+                  ],
+                  "credit": null,
+                  "terms": {
+                    "wear": {
+                      "ok": true,
+                      "says": "file"
+                    },
+                    "change": {
+                      "ok": true,
+                      "says": "file"
+                    },
+                    "pass_on": {
+                      "ok": true,
+                      "says": "maker"
+                    },
+                    "pass_on_changed": {
+                      "ok": true,
+                      "says": "file"
+                    }
+                  },
+                  "from": null
+                }
+              ],
+              "entering_number": "p-1041"
+            }
+          ],
+          "returning": "4375a26a-be11-4980-b80f-56a4174ae8cf"
+        }
+      },
+      "token": "eyJhbGciOiJFUzM4NCIsInR5cCI6ImRvY2tpbmcrand0Iiwia2lkIjoiWng1dTJ0QlgyN3JFdV9DWEpJMXFFRHYyd1U0SENIOThGeXJWOWxWYVR6VSJ9.eyJ2IjoiMC4xIiwia2luZCI6ImFzayIsImlzcyI6Imh0dHBzOi8vc3RhcmJhc2UuZXhhbXBsZSIsImF1ZCI6Imh0dHBzOi8vc3RhdGlvbi5leGFtcGxlIiwianRpIjoiMmY0YzNiYzQtMjM0OC00NTQyLTg0ZWEtM2QwNmJlM2E1YWJlIiwiaWF0IjoxNzk4MzE3MDAwLCJleHAiOjE3OTgzMTcwNjAsImJvZHkiOnsidHJpcCI6IjA5YjNkNzQ3LTYxOGUtNGQwZi1iNDdmLWFkMjgxYjZmNWFjMiIsImRvY2siOiJkb2NrLTEiLCJ0cmF2ZWxsZXJzIjpbeyJsZWF2aW5nX251bWJlciI6InU3IiwibmFtZSI6ImFsaWNlX2IiLCJ3ZWFyIjoiYnJvdWdodCIsInRoaW5ncyI6W3sia2luZCI6ImF2YXRhciIsIml0ZW0iOiI2M2VhOWU2Yy0yN2UwLTQ3ZWUtOThhNS1lYmYzMzNjYTkwN2MiLCJuYW1lIjoiRm94IGVuZ2luZWVyIiwiaGFzaCI6InNoYTI1NjoxM2JlZmFlZmNjZGIxOTMwNjViMjEyNTFjYjBkODkyNDM2NzljMzdkZmY4MmMxNjc1YjIxZjBmODA1MTdiZTk5Iiwic2l6ZSI6MjQsImZvcm1hdCI6InZybS0xLjAiLCJ0dXJuIjowLCJtYWRlX2J5IjpbIkFsaWNlIl0sImNyZWRpdCI6bnVsbCwidGVybXMiOnsid2VhciI6eyJvayI6dHJ1ZSwic2F5cyI6ImZpbGUifSwiY2hhbmdlIjp7Im9rIjp0cnVlLCJzYXlzIjoiZmlsZSJ9LCJwYXNzX29uIjp7Im9rIjp0cnVlLCJzYXlzIjoibWFrZXIifSwicGFzc19vbl9jaGFuZ2VkIjp7Im9rIjp0cnVlLCJzYXlzIjoiZmlsZSJ9fSwiZnJvbSI6bnVsbH1dLCJlbnRlcmluZ19udW1iZXIiOiJwLTEwNDEifV0sInJldHVybmluZyI6IjQzNzVhMjZhLWJlMTEtNDk4MC1iODBmLTU2YTQxNzRhZThjZiJ9fQ.IXfI2Wys7Ci3eH3u_mxkOy1UX-WTGt_6n-sJa0EgOV_hQuKMtkeU4dB8eA6qf74nr-hG-HjwtF9jz9jiVruXZsvSA3AdeAAwH8tLhm30MSeIdpDakriy_-IM1XSa4VnY"
+    },
+    "ask-home-answer": {
+      "signed_by": "https://station.example",
+      "header": {
+        "alg": "ES384",
+        "typ": "docking+jwt",
+        "kid": "MCl_fAcSR0cqSM0g6B17iOEarq0q253UtXlDECgECOU"
+      },
+      "payload": {
+        "v": "0.1",
+        "kind": "answer",
+        "iss": "https://station.example",
+        "aud": "https://starbase.example",
+        "jti": "1d15f2b2-d1df-4a27-b7cc-071699558c6b",
+        "re": "2f4c3bc4-2348-4542-84ea-3d06be3a5abe",
+        "iat": 1798317000,
+        "exp": 1798317060,
+        "body": {
+          "trip": "09b3d747-618e-4d0f-b47f-ad281b6f5ac2",
+          "result": "yes",
+          "travellers": [
+            {
+              "leaving_number": "u7",
+              "code": "OwhksLEnbYx5ZeQ90wImIZowXSYRx2wG",
+              "code_ends": 1798317120,
+              "wait": 600,
+              "linked": true,
+              "newcomers": "invite",
+              "keeps_look": false,
+              "things": [
+                {
+                  "item": "63ea9e6c-27e0-47ee-98a5-ebf333ca907c",
+                  "answer": "have"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "token": "eyJhbGciOiJFUzM4NCIsInR5cCI6ImRvY2tpbmcrand0Iiwia2lkIjoiTUNsX2ZBY1NSMGNxU00wZzZCMTdpT0VhcnEwcTI1M1V0WGxERUNnRUNPVSJ9.eyJ2IjoiMC4xIiwia2luZCI6ImFuc3dlciIsImlzcyI6Imh0dHBzOi8vc3RhdGlvbi5leGFtcGxlIiwiYXVkIjoiaHR0cHM6Ly9zdGFyYmFzZS5leGFtcGxlIiwianRpIjoiMWQxNWYyYjItZDFkZi00YTI3LWI3Y2MtMDcxNjk5NTU4YzZiIiwicmUiOiIyZjRjM2JjNC0yMzQ4LTQ1NDItODRlYS0zZDA2YmUzYTVhYmUiLCJpYXQiOjE3OTgzMTcwMDAsImV4cCI6MTc5ODMxNzA2MCwiYm9keSI6eyJ0cmlwIjoiMDliM2Q3NDctNjE4ZS00ZDBmLWI0N2YtYWQyODFiNmY1YWMyIiwicmVzdWx0IjoieWVzIiwidHJhdmVsbGVycyI6W3sibGVhdmluZ19udW1iZXIiOiJ1NyIsImNvZGUiOiJPd2hrc0xFbmJZeDVaZVE5MHdJbUlab3dYU1lSeDJ3RyIsImNvZGVfZW5kcyI6MTc5ODMxNzEyMCwid2FpdCI6NjAwLCJsaW5rZWQiOnRydWUsIm5ld2NvbWVycyI6Imludml0ZSIsImtlZXBzX2xvb2siOmZhbHNlLCJ0aGluZ3MiOlt7Iml0ZW0iOiI2M2VhOWU2Yy0yN2UwLTQ3ZWUtOThhNS1lYmYzMzNjYTkwN2MiLCJhbnN3ZXIiOiJoYXZlIn1dfV19fQ.g-0qmBv20vgpIAnycjCh3QpTTH9w-J4sjjJ0IUjbk22gu4ZbjipU3oEPgRkcmMul7-Eb_-1vneCsy0FQ5WEALAEQ1oL49m15LI7Sx3wQU-3mU5MXrnvh68Sy8rajUiYN"
+    },
+    "ask-refused": {
+      "signed_by": "https://starbase.example",
+      "header": {
+        "alg": "ES384",
+        "typ": "docking+jwt",
+        "kid": "Zx5u2tBX27rEu_CXJI1qEDv2wU4HCH98FyrV9lVaTzU"
+      },
+      "payload": {
+        "v": "0.1",
+        "kind": "ask",
+        "iss": "https://starbase.example",
+        "aud": "https://station.example",
+        "jti": "f1491369-d800-4fa5-ae10-e407a529a43b",
+        "iat": 1798317000,
+        "exp": 1798317060,
+        "body": {
+          "trip": "e34d4db4-2a41-46d2-90ed-c25d9594469d",
+          "dock": "dock-1",
+          "travellers": [
+            {
+              "leaving_number": "u7",
+              "name": "alice_b",
+              "wear": "brought",
+              "things": [],
+              "entering_number": "p-1041"
+            }
+          ],
+          "returning": "4375a26a-be11-4980-b80f-56a4174ae8cf"
+        }
+      },
+      "token": "eyJhbGciOiJFUzM4NCIsInR5cCI6ImRvY2tpbmcrand0Iiwia2lkIjoiWng1dTJ0QlgyN3JFdV9DWEpJMXFFRHYyd1U0SENIOThGeXJWOWxWYVR6VSJ9.eyJ2IjoiMC4xIiwia2luZCI6ImFzayIsImlzcyI6Imh0dHBzOi8vc3RhcmJhc2UuZXhhbXBsZSIsImF1ZCI6Imh0dHBzOi8vc3RhdGlvbi5leGFtcGxlIiwianRpIjoiZjE0OTEzNjktZDgwMC00ZmE1LWFlMTAtZTQwN2E1MjlhNDNiIiwiaWF0IjoxNzk4MzE3MDAwLCJleHAiOjE3OTgzMTcwNjAsImJvZHkiOnsidHJpcCI6ImUzNGQ0ZGI0LTJhNDEtNDZkMi05MGVkLWMyNWQ5NTk0NDY5ZCIsImRvY2siOiJkb2NrLTEiLCJ0cmF2ZWxsZXJzIjpbeyJsZWF2aW5nX251bWJlciI6InU3IiwibmFtZSI6ImFsaWNlX2IiLCJ3ZWFyIjoiYnJvdWdodCIsInRoaW5ncyI6W10sImVudGVyaW5nX251bWJlciI6InAtMTA0MSJ9XSwicmV0dXJuaW5nIjoiNDM3NWEyNmEtYmUxMS00OTgwLWI4MGYtNTZhNDE3NGFlOGNmIn19.i9oTaPDnuGeKAwuJfMaCg51K28zxP27g90onyafCF-8V_2P5d08lIAXXFKEfoWSEkMhFJgFBSBDjUFVj78P6k-JYkWmVLUhmtnwK0LwnBOZjrGuYyWWP6kPyICGFOH47"
+    },
+    "ask-refused-answer": {
+      "signed_by": "https://station.example",
+      "header": {
+        "alg": "ES384",
+        "typ": "docking+jwt",
+        "kid": "MCl_fAcSR0cqSM0g6B17iOEarq0q253UtXlDECgECOU"
+      },
+      "payload": {
+        "v": "0.1",
+        "kind": "answer",
+        "iss": "https://station.example",
+        "aud": "https://starbase.example",
+        "jti": "9d6a0dbe-44cc-4db9-809a-03d9a2135a74",
+        "re": "f1491369-d800-4fa5-ae10-e407a529a43b",
+        "iat": 1798317000,
+        "exp": 1798317060,
+        "body": {
+          "trip": "e34d4db4-2a41-46d2-90ed-c25d9594469d",
+          "result": "no",
+          "reason": "closed"
+        }
+      },
+      "token": "eyJhbGciOiJFUzM4NCIsInR5cCI6ImRvY2tpbmcrand0Iiwia2lkIjoiTUNsX2ZBY1NSMGNxU00wZzZCMTdpT0VhcnEwcTI1M1V0WGxERUNnRUNPVSJ9.eyJ2IjoiMC4xIiwia2luZCI6ImFuc3dlciIsImlzcyI6Imh0dHBzOi8vc3RhdGlvbi5leGFtcGxlIiwiYXVkIjoiaHR0cHM6Ly9zdGFyYmFzZS5leGFtcGxlIiwianRpIjoiOWQ2YTBkYmUtNDRjYy00ZGI5LTgwOWEtMDNkOWEyMTM1YTc0IiwicmUiOiJmMTQ5MTM2OS1kODAwLTRmYTUtYWUxMC1lNDA3YTUyOWE0M2IiLCJpYXQiOjE3OTgzMTcwMDAsImV4cCI6MTc5ODMxNzA2MCwiYm9keSI6eyJ0cmlwIjoiZTM0ZDRkYjQtMmE0MS00NmQyLTkwZWQtYzI1ZDk1OTQ0NjlkIiwicmVzdWx0Ijoibm8iLCJyZWFzb24iOiJjbG9zZWQifX0.p4B_TnCl23PqbRZEinGn4MBi2ksOm8i5cWajzQqJ_0uwqNhOIFcVrUpSeqouxnuEW7NE-webKnIX_Js78PbuEFa6q432wAkWlpwUsS7F7AYVxOUNTDVH58OOQiN38BP5"
+    },
+    "ask-again": {
+      "signed_by": "https://station.example",
+      "header": {
+        "alg": "ES384",
+        "typ": "docking+jwt",
+        "kid": "MCl_fAcSR0cqSM0g6B17iOEarq0q253UtXlDECgECOU"
+      },
+      "payload": {
+        "v": "0.1",
+        "kind": "ask",
+        "iss": "https://station.example",
+        "aud": "https://starbase.example",
+        "jti": "3abc3b3b-1da6-4081-b6bf-c605530f0b7c",
+        "iat": 1798317000,
+        "exp": 1798317060,
+        "body": {
+          "trip": "fe4a0d10-2baf-4b1c-a457-391f9df4eb0d",
+          "dock": "dock-1",
+          "travellers": [
+            {
+              "leaving_number": "p-1041",
+              "name": "Alice",
+              "wear": "brought",
+              "things": [
+                {
+                  "kind": "avatar",
+                  "item": "63ea9e6c-27e0-47ee-98a5-ebf333ca907c",
+                  "name": "Fox engineer",
+                  "hash": "sha256:13befaefccdb193065b21251cb0d89243679c37dff82c1675b21f0f80517be99",
+                  "size": 24,
+                  "format": "vrm-1.0",
+                  "turn": 0,
+                  "made_by": [
+                    "Alice"
+                  ],
+                  "credit": null,
+                  "terms": {
+                    "wear": {
+                      "ok": true,
+                      "says": "file"
+                    },
+                    "change": {
+                      "ok": true,
+                      "says": "file"
+                    },
+                    "pass_on": {
+                      "ok": true,
+                      "says": "maker"
+                    },
+                    "pass_on_changed": {
+                      "ok": true,
+                      "says": "file"
+                    }
+                  },
+                  "from": null
+                }
+              ],
+              "entering_number": "u7"
+            }
+          ]
+        }
+      },
+      "token": "eyJhbGciOiJFUzM4NCIsInR5cCI6ImRvY2tpbmcrand0Iiwia2lkIjoiTUNsX2ZBY1NSMGNxU00wZzZCMTdpT0VhcnEwcTI1M1V0WGxERUNnRUNPVSJ9.eyJ2IjoiMC4xIiwia2luZCI6ImFzayIsImlzcyI6Imh0dHBzOi8vc3RhdGlvbi5leGFtcGxlIiwiYXVkIjoiaHR0cHM6Ly9zdGFyYmFzZS5leGFtcGxlIiwianRpIjoiM2FiYzNiM2ItMWRhNi00MDgxLWI2YmYtYzYwNTUzMGYwYjdjIiwiaWF0IjoxNzk4MzE3MDAwLCJleHAiOjE3OTgzMTcwNjAsImJvZHkiOnsidHJpcCI6ImZlNGEwZDEwLTJiYWYtNGIxYy1hNDU3LTM5MWY5ZGY0ZWIwZCIsImRvY2siOiJkb2NrLTEiLCJ0cmF2ZWxsZXJzIjpbeyJsZWF2aW5nX251bWJlciI6InAtMTA0MSIsIm5hbWUiOiJBbGljZSIsIndlYXIiOiJicm91Z2h0IiwidGhpbmdzIjpbeyJraW5kIjoiYXZhdGFyIiwiaXRlbSI6IjYzZWE5ZTZjLTI3ZTAtNDdlZS05OGE1LWViZjMzM2NhOTA3YyIsIm5hbWUiOiJGb3ggZW5naW5lZXIiLCJoYXNoIjoic2hhMjU2OjEzYmVmYWVmY2NkYjE5MzA2NWIyMTI1MWNiMGQ4OTI0MzY3OWMzN2RmZjgyYzE2NzViMjFmMGY4MDUxN2JlOTkiLCJzaXplIjoyNCwiZm9ybWF0IjoidnJtLTEuMCIsInR1cm4iOjAsIm1hZGVfYnkiOlsiQWxpY2UiXSwiY3JlZGl0IjpudWxsLCJ0ZXJtcyI6eyJ3ZWFyIjp7Im9rIjp0cnVlLCJzYXlzIjoiZmlsZSJ9LCJjaGFuZ2UiOnsib2siOnRydWUsInNheXMiOiJmaWxlIn0sInBhc3Nfb24iOnsib2siOnRydWUsInNheXMiOiJtYWtlciJ9LCJwYXNzX29uX2NoYW5nZWQiOnsib2siOnRydWUsInNheXMiOiJmaWxlIn19LCJmcm9tIjpudWxsfV0sImVudGVyaW5nX251bWJlciI6InU3In1dfX0.mmQI8oGVo95ApTeHo2TM8W-p3tLaVtpjGyXoh2xZNGSGUrKUbArrsGtP4f1YILssaXT03Q2sdsrStrXlgkb52RRJv8t714FR3VW3TZKKGTyVF3WPDRn8xYqcsaEHqa3r"
+    },
+    "ask-again-answer": {
+      "signed_by": "https://starbase.example",
+      "header": {
+        "alg": "ES384",
+        "typ": "docking+jwt",
+        "kid": "Zx5u2tBX27rEu_CXJI1qEDv2wU4HCH98FyrV9lVaTzU"
+      },
+      "payload": {
+        "v": "0.1",
+        "kind": "answer",
+        "iss": "https://starbase.example",
+        "aud": "https://station.example",
+        "jti": "4553b5b6-e5af-4c50-b049-8fb4d6ce956e",
+        "re": "3abc3b3b-1da6-4081-b6bf-c605530f0b7c",
+        "iat": 1798317000,
+        "exp": 1798317060,
+        "body": {
+          "trip": "fe4a0d10-2baf-4b1c-a457-391f9df4eb0d",
+          "result": "yes",
+          "travellers": [
+            {
+              "leaving_number": "p-1041",
+              "code": "Sfcxa8DuEuThLgj3ok23FUifhvSIMOwu",
+              "code_ends": 1798317120,
+              "wait": 600,
+              "linked": true,
+              "newcomers": "invite",
+              "keeps_look": false,
+              "things": [
+                {
+                  "item": "63ea9e6c-27e0-47ee-98a5-ebf333ca907c",
+                  "answer": "have"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "token": "eyJhbGciOiJFUzM4NCIsInR5cCI6ImRvY2tpbmcrand0Iiwia2lkIjoiWng1dTJ0QlgyN3JFdV9DWEpJMXFFRHYyd1U0SENIOThGeXJWOWxWYVR6VSJ9.eyJ2IjoiMC4xIiwia2luZCI6ImFuc3dlciIsImlzcyI6Imh0dHBzOi8vc3RhcmJhc2UuZXhhbXBsZSIsImF1ZCI6Imh0dHBzOi8vc3RhdGlvbi5leGFtcGxlIiwianRpIjoiNDU1M2I1YjYtZTVhZi00YzUwLWIwNDktOGZiNGQ2Y2U5NTZlIiwicmUiOiIzYWJjM2IzYi0xZGE2LTQwODEtYjZiZi1jNjA1NTMwZjBiN2MiLCJpYXQiOjE3OTgzMTcwMDAsImV4cCI6MTc5ODMxNzA2MCwiYm9keSI6eyJ0cmlwIjoiZmU0YTBkMTAtMmJhZi00YjFjLWE0NTctMzkxZjlkZjRlYjBkIiwicmVzdWx0IjoieWVzIiwidHJhdmVsbGVycyI6W3sibGVhdmluZ19udW1iZXIiOiJwLTEwNDEiLCJjb2RlIjoiU2ZjeGE4RHVFdVRoTGdqM29rMjNGVWlmaHZTSU1Pd3UiLCJjb2RlX2VuZHMiOjE3OTgzMTcxMjAsIndhaXQiOjYwMCwibGlua2VkIjp0cnVlLCJuZXdjb21lcnMiOiJpbnZpdGUiLCJrZWVwc19sb29rIjpmYWxzZSwidGhpbmdzIjpbeyJpdGVtIjoiNjNlYTllNmMtMjdlMC00N2VlLTk4YTUtZWJmMzMzY2E5MDdjIiwiYW5zd2VyIjoiaGF2ZSJ9XX1dfX0.DSgq3_OQD_WnFNZ8RGHQsVSJ_XJavo603ujIQSgHGoSKQ1Jhsyqe7U0Ri9Jtum4EozssVOU_jiDiXWo3Fw6erdVeFRYjHOuFKytwRQiIjTwEE4zDjFB1Oux2sBobthLl"
+    },
+    "error": {
+      "signed_by": "https://starbase.example",
+      "header": {
+        "alg": "ES384",
+        "typ": "docking+jwt",
+        "kid": "Zx5u2tBX27rEu_CXJI1qEDv2wU4HCH98FyrV9lVaTzU"
+      },
+      "payload": {
+        "v": "0.1",
+        "kind": "error",
+        "iss": "https://starbase.example",
+        "aud": "https://station.example",
+        "jti": "d859f15a-1616-4764-a379-ca7b9eaf5a15",
+        "re": "4b1e0a13-6101-46ae-9c45-42bbae150735",
+        "iat": 1798317000,
+        "exp": 1798317060,
+        "body": {
+          "code": "repeated"
+        }
+      },
+      "token": "eyJhbGciOiJFUzM4NCIsInR5cCI6ImRvY2tpbmcrand0Iiwia2lkIjoiWng1dTJ0QlgyN3JFdV9DWEpJMXFFRHYyd1U0SENIOThGeXJWOWxWYVR6VSJ9.eyJ2IjoiMC4xIiwia2luZCI6ImVycm9yIiwiaXNzIjoiaHR0cHM6Ly9zdGFyYmFzZS5leGFtcGxlIiwiYXVkIjoiaHR0cHM6Ly9zdGF0aW9uLmV4YW1wbGUiLCJqdGkiOiJkODU5ZjE1YS0xNjE2LTQ3NjQtYTM3OS1jYTdiOWVhZjVhMTUiLCJyZSI6IjRiMWUwYTEzLTYxMDEtNDZhZS05YzQ1LTQyYmJhZTE1MDczNSIsImlhdCI6MTc5ODMxNzAwMCwiZXhwIjoxNzk4MzE3MDYwLCJib2R5Ijp7ImNvZGUiOiJyZXBlYXRlZCJ9fQ.vMNk-4FOiJwPFKt_AciwkdwuytTBiVmu9pgm0NKtVM5p7-q1wqxmB1hNo3XTCJXZbkYm_EYYTPh3rA67VgVqq2eY6yHXrQG0oIUYdhvLp4KhbujVwCszdHWjwdREmyiW"
+    }
+  }
+}
