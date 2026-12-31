@@ -130,7 +130,7 @@ Then it belongs to whoever uploaded it. **Nothing in a bundle is proved.** Anybo
 
 #### From a link
 
-A world may also take a link to a bundle that lies somewhere public. Its **server** fetches the bundle, and not the player's browser: another site often refuses a browser's request, a world in a closed frame has no network, and a visitor's address would be shown to a stranger.
+A world may also take a link to a bundle that lies somewhere public. Its **server** fetches the bundle, and not the player's browser: another site often refuses a browser's request, a world in a closed frame may have no network, and a visitor's address would be shown to a stranger.
 
 It is fetched once, checked like an upload, and kept. After that the link is not used again, so nothing changes when the file behind it does.
 
