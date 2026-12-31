@@ -95,7 +95,7 @@ An example. Its hashes and sizes are made up, and belong to no file:
 
 | | You need | The other server needs |
 |---|---|---|
-| **By hand** | A button that makes a bundle | A place to upload one, and the checks |
+| **By hand** | A button that makes a bundle | A place to upload one or paste a link to it, and the checks |
 | **As a parcel** | Pairing, and a link between the two accounts | The same, and one new message |
 | **As luggage** | The whole crossing | The same |
 
@@ -128,6 +128,22 @@ A bundle is a ZIP file, whose name ends in `.thing.zip`, with exactly three file
 
 Then it belongs to whoever uploaded it. **Nothing in a bundle is proved.** Anybody can write a card, so *won at the claw game* is only a claim. Friends can hand each other bundles too, and then each has one.
 
+#### From a link
+
+A world may also take a link to a bundle that lies somewhere public. Its **server** fetches the bundle, and not the player's browser: another site often refuses a browser's request, a world in a closed frame has no network, and a visitor's address would be shown to a stranger.
+
+It is fetched once, checked like an upload, and kept. After that the link is not used again, so nothing changes when the file behind it does.
+
+A server that fetches whatever address it is given can be sent to places that only it can reach. So it keeps to these:
+
+- **Only `https`,** on port 443, with no name or password in the address.
+- **Only public addresses.** Look the name up, refuse if any address it gives is private, loopback, link-local or otherwise not public, in IPv4 or IPv6, and connect to the address that was checked. Looking it up a second time could give another one.
+- **At most three redirects,** each checked in the same way.
+- **Nothing about the player goes along:** no cookie, no sign-in, no name.
+- **Stop at the size that an upload may have,** counted as it arrives and not as the other side states it, and after 30 seconds.
+- **Only a player who is signed in may ask,** and only so often.
+- **When it fails, say only that it could not be fetched.** What was found there may be a clue to somebody who is feeling their way around.
+
 ### As a parcel
 
 *Send this to my shelf over there.* Nobody walks anywhere.
@@ -158,6 +174,7 @@ None of these is worked out. They are here to show that the form has room for th
 
 | Kind | Would be | Beyond an object, its card would have |
 |---|---|---|
+| **Book** | A text to read: one Markdown file in place of the model, with its cover as the picture. It has no HTML in it, and nothing that is loaded from elsewhere. Each world puts the cover on a book of its own, and an agent can read it as well as a person can. What it says is never an instruction | Its language, which parts were measured and which are only remembered, and perhaps a link to what it rests on |
 | **Accessory** | A hat or a bag: a small model on one of the bones that every VRM has | The bone, and how it sits there |
 | **Outfit** | Another whole avatar, as the contract says | Which avatar it belongs with |
 | **Pet** | A model with a skeleton and movements of its own | Which movement is standing, walking and so on, and how fast each one goes. When it does what is the world's affair |
@@ -171,6 +188,7 @@ Games and worlds are programs. Whoever runs a server chooses which of them it ru
 1. **Where would a thing from elsewhere be with you first:** on a table, on a shelf, or in somebody's hand?
 2. **What can your world load?** Is a plain `.glb` all right, and what would your limits be?
 3. **Does it run in a closed frame?** Then the page around it has to hand it the files. Is that possible?
-4. **Is carrying by hand enough to begin with?**
+4. **Is carrying by hand enough to begin with?** Would you take an upload, a link, or both?
 5. **May two accounts be linked without a crossing,** from a settings page?
-6. **What is missing, or more than you want to build?**
+6. **Would you have a use for books,** and what would a book's card have to say?
+7. **What is missing, or more than you want to build?**
