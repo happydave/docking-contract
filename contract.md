@@ -611,7 +611,7 @@ Never log codes, cookies or whole messages.
 
 None of this is in version 0.1. It is here so that you can say early if it is about to go wrong.
 
-- **Plushies and other objects,** won in one world and taken to a shelf or a guest room in the other. One plain glTF file, its real size, and an `item`.
+- **Plushies and other objects,** won in one world and taken to a shelf or a guest room in the other. One plain glTF file, its real size, and an `item`. There is [a proposal](things.md) for these.
 - **Outfits:** another whole avatar that belongs with the first. **Accessories:** a hat or a bag on one of the bones that every VRM has.
 - **Going together:** several travellers in one trip. That is why `travellers` is a list.
 - **Pictures** of servers and of things, for the panel and the shelves.

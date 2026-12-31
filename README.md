@@ -13,6 +13,7 @@ Each server keeps its own accounts, its own rules and its own way of looking. Th
 | File | What it is |
 |---|---|
 | [contract.md](contract.md) | The contract: pairing two servers, each message, the browser's steps, avatars and their cards, refusals, times and limits |
+| [things.md](things.md) | A proposal, not part of the contract yet: how plushies and other objects could travel, by hand to begin with |
 | [crossing.py](crossing.py) | Two small pretend servers that follow it. They play a first visit, the way home and a second visit, and then what has to be refused |
 | [examples.json](examples.json) | The messages of that run, signed, with the keys of both servers |
 | [check_with_pyjwt.py](check_with_pyjwt.py) | Reads the examples with a JWT library that `crossing.py` does not use |
